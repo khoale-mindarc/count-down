@@ -1,0 +1,65 @@
+html, * {
+    height: 100vh;
+}
+body {
+    font-family: "Helvetica Neue", "Luxi Sans", "DejaVu Sans", Tahoma, "Hiragino Sans GB", "Microsoft Yahei", sans-serif;
+    background: #79a8ae;
+    color: #CFEBE4;
+    font-size: 18px;
+    line-height: 2;
+    letter-spacing: 1.2px;
+    margin: 0;
+}
+.body--ready {
+    background: black;
+}
+canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 0;
+}
+
+#rainCanvas, .canvas {
+    z-index: 1;
+}
+
+#fireCanvas {
+    z-index: 2;
+    display: none;
+}
+
+#cas {
+    z-index: 4;
+    display: none;
+}
+
+/* Gift message styles */
+.button-container {
+    display: none;
+    background-color: #ee3d3d00;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 5;
+}
+
+.container {
+    text-align: justify;
+    padding: 20px;
+    border: 5px solid #ff0000;
+    border-radius: 10px;
+    background-color: #ffffff;
+    margin-bottom: 10px;
+    line-height: 1.5;
+    font-weight: bold;
+    font-size: 20px;
+    color: #000;
+}
